@@ -1,0 +1,6 @@
+id=d3v_performance
+name=D3V Performance Mode
+version=v1.2-ksu
+versionCode=3
+author=Deva (via Muse)
+description=Full performance mode at boot for KernelSU: CPU governor=performance with min freq pinned to max on all clusters, GPU pinned to max power level (KGSL offers only msm-adreno-tz governor). Thermal safety left untouched. Disable this module + reboot to revert.

@@ -1,0 +1,8 @@
+allow su sysfs_devices_system_cpu file { open read write getattr setattr lock ioctl }
+allow su sysfs_devices_system_cpu dir { open read search getattr }
+allow su vendor_sysfs_kgsl file { open read write getattr setattr lock ioctl }
+allow su vendor_sysfs_kgsl dir { open read search getattr }
+allow init sysfs_devices_system_cpu file { open read write getattr setattr lock ioctl }
+allow init sysfs_devices_system_cpu dir { open read search getattr }
+allow init vendor_sysfs_kgsl file { open read write getattr setattr lock ioctl }
+allow init vendor_sysfs_kgsl dir { open read search getattr }

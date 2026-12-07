@@ -1,0 +1,4 @@
+allow magisk sysfs_devices_system_cpu file { open read write getattr setattr lock ioctl }
+allow magisk sysfs_devices_system_cpu dir { open read search getattr }
+allow magisk vendor_sysfs_kgsl file { open read write getattr setattr lock ioctl }
+allow magisk vendor_sysfs_kgsl dir { open read search getattr }
